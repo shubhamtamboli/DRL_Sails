@@ -1,0 +1,11 @@
+﻿numpy
+scipy
+matplotlib
+torch
+gymnasium
+stable-baselines3[extra]
+opencv-python
+jupyter
+tqdm 
+rich
+platypus-opt
